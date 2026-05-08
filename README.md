@@ -1,0 +1,2 @@
+# Laltu-farm
+Stock
